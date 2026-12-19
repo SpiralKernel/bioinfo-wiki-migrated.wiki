@@ -1,6 +1,6 @@
 ### BioWiki
 
-[专题总览](https://github.com/SpiralKernel/bioinfo-wiki-migrated) · [关键词库](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/关键词库/README.md) · [离线阅读包](https://github.com/SpiralKernel/bioinfo-wiki-migrated/archive/refs/heads/main.zip)
+[网页版](https://spiralkernel.github.io/bioinfo-wiki-migrated/) · [专题总览](https://github.com/SpiralKernel/bioinfo-wiki-migrated) · [关键词库](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/关键词库/README.md) · [离线阅读包](https://github.com/SpiralKernel/bioinfo-wiki-migrated/archive/refs/heads/main.zip)
 
 ### 专题
 
@@ -16,3 +16,5 @@
 - [09 · 宏基因组与微生物组全流程](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/09-%E5%AE%8F%E5%9F%BA%E5%9B%A0%E7%BB%84%E4%B8%8E%E5%BE%AE%E7%94%9F%E7%89%A9%E7%BB%84%E5%85%A8%E6%B5%81%E7%A8%8B/README.md)
 - [10 · 空间组学与单细胞多模态整合](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/10-%E7%A9%BA%E9%97%B4%E7%BB%84%E5%AD%A6%E4%B8%8E%E5%8D%95%E7%BB%86%E8%83%9E%E5%A4%9A%E6%A8%A1%E6%80%81%E6%95%B4%E5%90%88/README.md)
 - [11 · 生物基础模型与Transformer应用](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/11-%E7%94%9F%E7%89%A9%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8ETransformer%E5%BA%94%E7%94%A8/README.md)
+- [12 · T2T基因组与图泛基因组](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/12-T2T%E5%9F%BA%E5%9B%A0%E7%BB%84%E4%B8%8E%E5%9B%BE%E6%B3%9B%E5%9F%BA%E5%9B%A0%E7%BB%84/README.md)
+- [13 · 蛋鸡遗传育种与生信实战](https://github.com/SpiralKernel/bioinfo-wiki-migrated/blob/main/wiki/13-%E8%9B%8B%E9%B8%A1%E9%81%97%E4%BC%A0%E8%82%B2%E7%A7%8D%E4%B8%8E%E7%94%9F%E4%BF%A1%E5%AE%9E%E6%88%98/README.md)
